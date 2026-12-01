@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+# data and results are never committed
+/data/
+result*/
+*.fasta
+*.fa
+*.bam
+*.bai
+*.csv
+*.xlsx
+*.png
+*.pdf
+*.log
+!tests/data/*.fasta

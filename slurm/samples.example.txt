@@ -1,0 +1,2 @@
+data/sample_A_aligned.fasta
+data/sample_B_aligned.fasta

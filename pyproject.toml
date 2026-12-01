@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsclust"
+version = "0.1.0"
+description = "DBSCAN clustering of HIV/SIV sequence alignments into quasispecies"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Niloofar Haghjoo" }]
+dependencies = [
+    "fastaio @ git+https://github.com/nrhaghjoo/fastaio.git",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+scripts = ["biopython", "openpyxl", "pillow", "img2pdf", "pypdf"]
+test = ["pytest", "biopython"]
+
+[tool.setuptools]
+packages = ["qsclust"]

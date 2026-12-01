@@ -1,0 +1,10 @@
+fastaio @ git+https://github.com/nrhaghjoo/fastaio.git
+numpy
+pandas
+scikit-learn
+matplotlib
+biopython
+openpyxl
+pillow
+img2pdf
+pypdf
